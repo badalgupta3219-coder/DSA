@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/badalgupta3219-coder/DSA/tree/master/0039-combination-sum) |
 | [0413-arithmetic-slices](https://github.com/badalgupta3219-coder/DSA/tree/master/0413-arithmetic-slices) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/badalgupta3219-coder/DSA/tree/master/0446-arithmetic-slices-ii-subsequence) |
 ## Dynamic Programming
@@ -17,4 +18,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0413-arithmetic-slices](https://github.com/badalgupta3219-coder/DSA/tree/master/0413-arithmetic-slices) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/badalgupta3219-coder/DSA/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
