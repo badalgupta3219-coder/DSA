@@ -22,4 +22,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/badalgupta3219-coder/DSA/tree/master/0039-combination-sum) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/badalgupta3219-coder/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/badalgupta3219-coder/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
