@@ -61,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/badalgupta3219-coder/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Database
+|  |
+| ------- |
+| [1517-find-users-with-valid-e-mails](https://github.com/badalgupta3219-coder/DSA/tree/master/1517-find-users-with-valid-e-mails) |
 <!---LeetCode Topics End-->
