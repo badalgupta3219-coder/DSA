@@ -1,24 +1,14 @@
 class Solution {
     public String resultingString(String s) {
-       StringBuilder sb = new StringBuilder();
-       for ( int  i = 0; i < s.length(); i++)
-       {
-        char curr = s.charAt(i);
-        int len = sb.length();
-        if ( len > 0 && adjacent( sb.charAt(len - 1), curr))
-        {
-            sb.deleteCharAt(len - 1);
+        char[] st = new char[s.length()];
+        int top = -1;
+        for (char a : s.toCharArray()) {
+            if (top >= 0 && (Math.abs(a - st[top]) == 1 || Math.abs(a - st[top]) == 25)) {
+                top--;
+            } else {
+                st[++top] = a;
+            }
         }
-        else
-        {
-            sb.append(curr);
-        }
-       }
-       return sb.toString();
-    }
-    private boolean adjacent( char a, char b)
-    {
-        int diff = Math.abs( a - b);
-        return diff == 1 || diff == 25;
+        return new String(st, 0, top + 1);
     }
 }
