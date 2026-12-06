@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/badalgupta3219-coder/DSA/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/badalgupta3219-coder/DSA/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0881-boats-to-save-people](https://github.com/badalgupta3219-coder/DSA/tree/master/0881-boats-to-save-people) |
+| [2097-valid-arrangement-of-pairs](https://github.com/badalgupta3219-coder/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -65,4 +66,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1517-find-users-with-valid-e-mails](https://github.com/badalgupta3219-coder/DSA/tree/master/1517-find-users-with-valid-e-mails) |
+## Depth-First Search
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/badalgupta3219-coder/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Graph Theory
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/badalgupta3219-coder/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/badalgupta3219-coder/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/badalgupta3219-coder/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/badalgupta3219-coder/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
