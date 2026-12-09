@@ -1,10 +1,11 @@
 class Solution {
     public int percentageLetter(String s, char letter) {
         int count = 0;
-        for ( int i = 0; i < s.length(); i++)
+        int n = s.length();
+        for ( char c : s.toCharArray())
         {
-            if ( s.charAt(i) == letter) count++;
+            if ( c == letter) count++;
         }
-        return count * 100 / s.length();
+        return count * 100 / n;
     }
 }
