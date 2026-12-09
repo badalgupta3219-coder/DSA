@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/badalgupta3219-coder/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2278-percentage-of-letter-in-string](https://github.com/badalgupta3219-coder/DSA/tree/master/2278-percentage-of-letter-in-string) |
 | [2301-match-substring-after-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/2301-match-substring-after-replacement) |
+| [3280-convert-date-to-binary](https://github.com/badalgupta3219-coder/DSA/tree/master/3280-convert-date-to-binary) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/badalgupta3219-coder/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/badalgupta3219-coder/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
@@ -109,4 +110,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/2301-match-substring-after-replacement) |
+## Math
+|  |
+| ------- |
+| [3280-convert-date-to-binary](https://github.com/badalgupta3219-coder/DSA/tree/master/3280-convert-date-to-binary) |
 <!---LeetCode Topics End-->
