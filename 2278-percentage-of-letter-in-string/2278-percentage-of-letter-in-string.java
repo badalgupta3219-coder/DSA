@@ -1,11 +1,6 @@
 class Solution {
     public int percentageLetter(String s, char letter) {
-        int count = 0;
-        int n = s.length();
-        for ( char c : s.toCharArray())
-        {
-            if ( c == letter) count++;
-        }
-        return count * 100 / n;
+        int removed = s.length() - s.replace(String.valueOf(letter), "").length();
+        return removed * 100 / s.length();
     }
 }
