@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/badalgupta3219-coder/DSA/tree/master/0181-employees-earning-more-than-their-managers) |
 | [1517-find-users-with-valid-e-mails](https://github.com/badalgupta3219-coder/DSA/tree/master/1517-find-users-with-valid-e-mails) |
 ## Depth-First Search
 |  |
