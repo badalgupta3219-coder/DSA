@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0181-employees-earning-more-than-their-managers](https://github.com/badalgupta3219-coder/DSA/tree/master/0181-employees-earning-more-than-their-managers) |
+| [0584-find-customer-referee](https://github.com/badalgupta3219-coder/DSA/tree/master/0584-find-customer-referee) |
 | [0620-not-boring-movies](https://github.com/badalgupta3219-coder/DSA/tree/master/0620-not-boring-movies) |
 | [1517-find-users-with-valid-e-mails](https://github.com/badalgupta3219-coder/DSA/tree/master/1517-find-users-with-valid-e-mails) |
 ## Depth-First Search
