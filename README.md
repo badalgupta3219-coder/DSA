@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/badalgupta3219-coder/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/badalgupta3219-coder/DSA/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -60,11 +61,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/badalgupta3219-coder/DSA/tree/master/0881-boats-to-save-people) |
 | [0969-pancake-sorting](https://github.com/badalgupta3219-coder/DSA/tree/master/0969-pancake-sorting) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/badalgupta3219-coder/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/badalgupta3219-coder/DSA/tree/master/0881-boats-to-save-people) |
 | [0969-pancake-sorting](https://github.com/badalgupta3219-coder/DSA/tree/master/0969-pancake-sorting) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Timsort
 |  |
 | ------- |
@@ -127,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3280-convert-date-to-binary](https://github.com/badalgupta3219-coder/DSA/tree/master/3280-convert-date-to-binary) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
