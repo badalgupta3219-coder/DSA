@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/badalgupta3219-coder/DSA/tree/master/2256-minimum-average-difference) |
+| [2485-find-the-pivot-integer](https://github.com/badalgupta3219-coder/DSA/tree/master/2485-find-the-pivot-integer) |
 ## Hash Table
 |  |
 | ------- |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [2485-find-the-pivot-integer](https://github.com/badalgupta3219-coder/DSA/tree/master/2485-find-the-pivot-integer) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/badalgupta3219-coder/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [3280-convert-date-to-binary](https://github.com/badalgupta3219-coder/DSA/tree/master/3280-convert-date-to-binary) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
