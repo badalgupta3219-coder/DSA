@@ -1,36 +1,34 @@
 class Solution {
     public int countPyramids(int[][] grid) {
         int m = grid.length, n = grid[0].length;
+        int total = 0;
+        int[][] f = new int[m][n];
 
-        int[][] pre = new int[m][n + 1];                      // pre[i][j] = ones in row i, columns 0..j-1
-        for (int i = 0; i < m; i++) {
+        for (int i = m - 1; i >= 0; i--) {                    // pyramids, apex on top: look at the row below
             for (int j = 0; j < n; j++) {
-                pre[i][j + 1] = pre[i][j] + grid[i][j];
+                if (grid[i][j] == 0) {
+                    f[i][j] = 0;
+                } else if (i == m - 1 || j == 0 || j == n - 1) {
+                    f[i][j] = 1;                              // no room to grow
+                } else {
+                    f[i][j] = 1 + Math.min(f[i + 1][j - 1], Math.min(f[i + 1][j], f[i + 1][j + 1]));
+                }
+                if (f[i][j] > 1) total += f[i][j] - 1;        // heights 2..f all count
             }
         }
 
-        int count = 0;
-        for (int i = 0; i < m; i++) {
+        for (int i = 0; i < m; i++) {                         // inverse pyramids: look at the row above
             for (int j = 0; j < n; j++) {
-                if (grid[i][j] == 0) continue;
-
-                for (int h = 2; i + h - 1 < m; h++) {         // pyramid, apex on top
-                    int row = i + h - 1;
-                    int l = j - (h - 1), r = j + (h - 1);
-                    if (l < 0 || r >= n) break;               // sticks out of the grid
-                    if (pre[row][r + 1] - pre[row][l] != r - l + 1) break;   // not all fertile
-                    count++;
+                if (grid[i][j] == 0) {
+                    f[i][j] = 0;
+                } else if (i == 0 || j == 0 || j == n - 1) {
+                    f[i][j] = 1;
+                } else {
+                    f[i][j] = 1 + Math.min(f[i - 1][j - 1], Math.min(f[i - 1][j], f[i - 1][j + 1]));
                 }
-
-                for (int h = 2; i - h + 1 >= 0; h++) {        // inverse pyramid, apex at the bottom
-                    int row = i - h + 1;
-                    int l = j - (h - 1), r = j + (h - 1);
-                    if (l < 0 || r >= n) break;
-                    if (pre[row][r + 1] - pre[row][l] != r - l + 1) break;
-                    count++;
-                }
+                if (f[i][j] > 1) total += f[i][j] - 1;
             }
         }
-        return count;
+        return total;
     }
 }
