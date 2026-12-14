@@ -2,7 +2,7 @@ class Solution {
     public int takeCharacters(String s, int k) {
         int n = s.length();
         if(k == 0) return 0;
-        int[]f = new int[1000000];
+        int[]f = new int[3];
         for(char c : s.toCharArray())
         {
             f[c - 'a']++;
