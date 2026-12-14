@@ -1,30 +1,70 @@
 class Solution {
+    int m, n;
     public int countPyramids(int[][] grid) {
-        return pass(grid, true) + pass(grid, false);
+        m = grid.length;
+        n = grid[0].length;
+
+        return pyramids(0, 0, grid) + invPyramids(m - 1, n - 1, grid);
+    }
+    int pyramids(int s, int e, int[][] grid) 
+    {
+        int ans = 0;
+        for(int i = s; i < m; i++) 
+        {
+            for(int j = e; j < n; j++) 
+            {
+                if(grid[i][j] == 1) 
+                {
+                    int d = 1;
+                    while(i + d < m && j - d >= 0 && j + d < n) 
+                    {
+                        boolean flag = true;
+                        for(int k = j - d; k <= j + d; k++) 
+                        {
+                            if(grid[i + d][k] == 0) 
+                            {
+                                flag = false;
+                                break;
+                            }
+                        }
+                        if(!flag) break;
+                        ans++;
+                        d++;
+                    }
+                }
+            }
+        }
+        return ans;
     }
 
-    int pass(int[][] grid, boolean fromBottom) {
-        int m = grid.length, n = grid[0].length;
-        int[] prev = new int[n];
-        int[] cur = new int[n];
-        int total = 0;
-
-        for (int step = 0; step < m; step++) {
-            int i = fromBottom ? m - 1 - step : step;         // rows in order, bottom-up or top-down
-            for (int j = 0; j < n; j++) {
-                if (grid[i][j] == 0) {
-                    cur[j] = 0;
-                } else if (step == 0 || j == 0 || j == n - 1) {
-                    cur[j] = 1;
-                } else {
-                    cur[j] = 1 + Math.min(prev[j - 1], Math.min(prev[j], prev[j + 1]));
+    int invPyramids(int s, int e, int[][] grid) 
+    {
+        int ans = 0;
+        for(int i = s; i >= 0; i--) 
+        {
+            for(int j = e; j >= 0; j--) 
+            {
+                if(grid[i][j] == 1) 
+                {
+                    int d = 1;
+                    while(i - d >= 0 && j - d >= 0 && j + d < n) 
+                    {
+                        boolean flag = true;
+                        for(int k = j - d; k <= j + d; k++) 
+                        {
+                            if(grid[i - d][k] == 0) 
+                            {
+                                flag = false;
+                                break;
+                            }
+                        }
+                        if(!flag) break;
+                        ans++;
+                        d++;
+                    }
                 }
-                if (cur[j] > 1) total += cur[j] - 1;
             }
-            int[] tmp = prev;                                 // this row becomes the previous row
-            prev = cur;
-            cur = tmp;
         }
-        return total;
+        return ans;
     }
 }
