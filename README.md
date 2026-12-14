@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/badalgupta3219-coder/DSA/tree/master/0881-boats-to-save-people) |
 | [0969-pancake-sorting](https://github.com/badalgupta3219-coder/DSA/tree/master/0969-pancake-sorting) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/badalgupta3219-coder/DSA/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/badalgupta3219-coder/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/badalgupta3219-coder/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/badalgupta3219-coder/DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/badalgupta3219-coder/DSA/tree/master/2295-replace-elements-in-an-array) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0413-arithmetic-slices](https://github.com/badalgupta3219-coder/DSA/tree/master/0413-arithmetic-slices) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/badalgupta3219-coder/DSA/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/badalgupta3219-coder/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/badalgupta3219-coder/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Sliding Window
 |  |
 | ------- |
@@ -174,4 +176,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/badalgupta3219-coder/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/badalgupta3219-coder/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
