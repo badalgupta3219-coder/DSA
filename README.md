@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0460-lfu-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0460-lfu-cache) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/badalgupta3219-coder/DSA/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2295-replace-elements-in-an-array](https://github.com/badalgupta3219-coder/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/2301-match-substring-after-replacement) |
@@ -197,4 +198,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/badalgupta3219-coder/DSA/tree/master/1992-find-all-groups-of-farmland) |
+## Linked List
+|  |
+| ------- |
+| [0460-lfu-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0460-lfu-cache) |
+## Design
+|  |
+| ------- |
+| [0460-lfu-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0460-lfu-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0460-lfu-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0460-lfu-cache) |
 <!---LeetCode Topics End-->
