@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/badalgupta3219-coder/DSA/tree/master/0881-boats-to-save-people) |
 | [0969-pancake-sorting](https://github.com/badalgupta3219-coder/DSA/tree/master/0969-pancake-sorting) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/badalgupta3219-coder/DSA/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [1992-find-all-groups-of-farmland](https://github.com/badalgupta3219-coder/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/badalgupta3219-coder/DSA/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/badalgupta3219-coder/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/badalgupta3219-coder/DSA/tree/master/2097-valid-arrangement-of-pairs) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/badalgupta3219-coder/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/badalgupta3219-coder/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
@@ -185,9 +187,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/badalgupta3219-coder/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/badalgupta3219-coder/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Counting
 |  |
 | ------- |
 | [2085-count-common-words-with-one-occurrence](https://github.com/badalgupta3219-coder/DSA/tree/master/2085-count-common-words-with-one-occurrence) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/badalgupta3219-coder/DSA/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
