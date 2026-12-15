@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0146-lru-cache) |
 | [0460-lfu-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0460-lfu-cache) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/badalgupta3219-coder/DSA/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2295-replace-elements-in-an-array](https://github.com/badalgupta3219-coder/DSA/tree/master/2295-replace-elements-in-an-array) |
@@ -201,13 +202,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0146-lru-cache) |
 | [0460-lfu-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0460-lfu-cache) |
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0146-lru-cache) |
 | [0460-lfu-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0460-lfu-cache) |
 ## Doubly-Linked List
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0146-lru-cache) |
 | [0460-lfu-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0460-lfu-cache) |
 <!---LeetCode Topics End-->
