@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/badalgupta3219-coder/DSA/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/badalgupta3219-coder/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/badalgupta3219-coder/DSA/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/badalgupta3219-coder/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/badalgupta3219-coder/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/badalgupta3219-coder/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Sliding Window
 |  |
 | ------- |
