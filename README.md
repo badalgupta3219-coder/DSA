@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/badalgupta3219-coder/DSA/tree/master/0039-combination-sum) |
 | [0134-gas-station](https://github.com/badalgupta3219-coder/DSA/tree/master/0134-gas-station) |
 | [0198-house-robber](https://github.com/badalgupta3219-coder/DSA/tree/master/0198-house-robber) |
+| [0380-insert-delete-getrandom-o1](https://github.com/badalgupta3219-coder/DSA/tree/master/0380-insert-delete-getrandom-o1) |
 | [0413-arithmetic-slices](https://github.com/badalgupta3219-coder/DSA/tree/master/0413-arithmetic-slices) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/badalgupta3219-coder/DSA/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/badalgupta3219-coder/DSA/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0146-lru-cache) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/badalgupta3219-coder/DSA/tree/master/0352-data-stream-as-disjoint-intervals) |
+| [0380-insert-delete-getrandom-o1](https://github.com/badalgupta3219-coder/DSA/tree/master/0380-insert-delete-getrandom-o1) |
 | [0460-lfu-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0460-lfu-cache) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/badalgupta3219-coder/DSA/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2295-replace-elements-in-an-array](https://github.com/badalgupta3219-coder/DSA/tree/master/2295-replace-elements-in-an-array) |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/badalgupta3219-coder/DSA/tree/master/0009-palindrome-number) |
+| [0380-insert-delete-getrandom-o1](https://github.com/badalgupta3219-coder/DSA/tree/master/0380-insert-delete-getrandom-o1) |
 | [2485-find-the-pivot-integer](https://github.com/badalgupta3219-coder/DSA/tree/master/2485-find-the-pivot-integer) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/badalgupta3219-coder/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [3280-convert-date-to-binary](https://github.com/badalgupta3219-coder/DSA/tree/master/3280-convert-date-to-binary) |
@@ -215,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0146-lru-cache) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/badalgupta3219-coder/DSA/tree/master/0352-data-stream-as-disjoint-intervals) |
+| [0380-insert-delete-getrandom-o1](https://github.com/badalgupta3219-coder/DSA/tree/master/0380-insert-delete-getrandom-o1) |
 | [0460-lfu-cache](https://github.com/badalgupta3219-coder/DSA/tree/master/0460-lfu-cache) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/badalgupta3219-coder/DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1032-stream-of-characters](https://github.com/badalgupta3219-coder/DSA/tree/master/1032-stream-of-characters) |
@@ -266,4 +270,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/badalgupta3219-coder/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/badalgupta3219-coder/DSA/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
