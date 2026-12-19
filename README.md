@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0969-pancake-sorting](https://github.com/badalgupta3219-coder/DSA/tree/master/0969-pancake-sorting) |
 | [1032-stream-of-characters](https://github.com/badalgupta3219-coder/DSA/tree/master/1032-stream-of-characters) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/badalgupta3219-coder/DSA/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/badalgupta3219-coder/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/badalgupta3219-coder/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/badalgupta3219-coder/DSA/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/badalgupta3219-coder/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/badalgupta3219-coder/DSA/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0881-boats-to-save-people](https://github.com/badalgupta3219-coder/DSA/tree/master/0881-boats-to-save-people) |
 | [0969-pancake-sorting](https://github.com/badalgupta3219-coder/DSA/tree/master/0969-pancake-sorting) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/badalgupta3219-coder/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/badalgupta3219-coder/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## String
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1032-stream-of-characters](https://github.com/badalgupta3219-coder/DSA/tree/master/1032-stream-of-characters) |
 | [1544-make-the-string-great](https://github.com/badalgupta3219-coder/DSA/tree/master/1544-make-the-string-great) |
 | [1844-replace-all-digits-with-characters](https://github.com/badalgupta3219-coder/DSA/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/badalgupta3219-coder/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/badalgupta3219-coder/DSA/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/badalgupta3219-coder/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2278-percentage-of-letter-in-string](https://github.com/badalgupta3219-coder/DSA/tree/master/2278-percentage-of-letter-in-string) |
