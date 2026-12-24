@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/badalgupta3219-coder/DSA/tree/master/0009-palindrome-number) |
+| [0319-bulb-switcher](https://github.com/badalgupta3219-coder/DSA/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/badalgupta3219-coder/DSA/tree/master/0380-insert-delete-getrandom-o1) |
 | [2485-find-the-pivot-integer](https://github.com/badalgupta3219-coder/DSA/tree/master/2485-find-the-pivot-integer) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/badalgupta3219-coder/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
@@ -277,4 +278,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/badalgupta3219-coder/DSA/tree/master/0380-insert-delete-getrandom-o1) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/badalgupta3219-coder/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
