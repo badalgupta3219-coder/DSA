@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/badalgupta3219-coder/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/badalgupta3219-coder/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/badalgupta3219-coder/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/badalgupta3219-coder/DSA/tree/master/0009-palindrome-number) |
 | [0319-bulb-switcher](https://github.com/badalgupta3219-coder/DSA/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/badalgupta3219-coder/DSA/tree/master/0380-insert-delete-getrandom-o1) |
+| [0672-bulb-switcher-ii](https://github.com/badalgupta3219-coder/DSA/tree/master/0672-bulb-switcher-ii) |
 | [2485-find-the-pivot-integer](https://github.com/badalgupta3219-coder/DSA/tree/master/2485-find-the-pivot-integer) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/badalgupta3219-coder/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [3280-convert-date-to-binary](https://github.com/badalgupta3219-coder/DSA/tree/master/3280-convert-date-to-binary) |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/badalgupta3219-coder/DSA/tree/master/0672-bulb-switcher-ii) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/badalgupta3219-coder/DSA/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 ## Number Theory
 |  |
@@ -211,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/badalgupta3219-coder/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/badalgupta3219-coder/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Linked List
 |  |
