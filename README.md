@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/badalgupta3219-coder/DSA/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/badalgupta3219-coder/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/badalgupta3219-coder/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/badalgupta3219-coder/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Dynamic Programming
 |  |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0969-pancake-sorting](https://github.com/badalgupta3219-coder/DSA/tree/master/0969-pancake-sorting) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/badalgupta3219-coder/DSA/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/badalgupta3219-coder/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Timsort
 |  |
 | ------- |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/badalgupta3219-coder/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/badalgupta3219-coder/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/badalgupta3219-coder/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/badalgupta3219-coder/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/badalgupta3219-coder/DSA/tree/master/3894-traffic-signal-color) |
 ## Database
 |  |
@@ -164,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/badalgupta3219-coder/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/badalgupta3219-coder/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/badalgupta3219-coder/DSA/tree/master/2516-take-k-of-each-character-from-left-and-right) |
+| [3842-toggle-light-bulbs](https://github.com/badalgupta3219-coder/DSA/tree/master/3842-toggle-light-bulbs) |
 ## String Matching
 |  |
 | ------- |
