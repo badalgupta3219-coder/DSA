@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/badalgupta3219-coder/DSA/tree/master/0039-combination-sum) |
 | [0134-gas-station](https://github.com/badalgupta3219-coder/DSA/tree/master/0134-gas-station) |
+| [0152-maximum-product-subarray](https://github.com/badalgupta3219-coder/DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/badalgupta3219-coder/DSA/tree/master/0198-house-robber) |
 | [0380-insert-delete-getrandom-o1](https://github.com/badalgupta3219-coder/DSA/tree/master/0380-insert-delete-getrandom-o1) |
 | [0413-arithmetic-slices](https://github.com/badalgupta3219-coder/DSA/tree/master/0413-arithmetic-slices) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/badalgupta3219-coder/DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/badalgupta3219-coder/DSA/tree/master/0198-house-robber) |
 | [0413-arithmetic-slices](https://github.com/badalgupta3219-coder/DSA/tree/master/0413-arithmetic-slices) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/badalgupta3219-coder/DSA/tree/master/0446-arithmetic-slices-ii-subsequence) |
