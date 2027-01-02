@@ -1,22 +1,17 @@
 class Solution {
     public int secondHighest(String s) {
-        int first = -1, second = -1;
-        int n = s.length();
-        for ( int i = 0; i < n; i++)
-        {
-            char c = s.charAt(i);
-            if ( c < '0' || c > '9') continue;
-            int d = c - '0';
-            if ( d > first)
-            {
-                second = first;
-                first = d;
+         int firstMax = -(int)1e5 , secondMax = -(int)1e5;
+        for(char ch : s.toCharArray()){
+            if(ch >= '0' && ch <= '9'){
+                if(ch - '0' > firstMax){
+                    secondMax = firstMax;
+                    firstMax = ch - '0';
+                }
+                else if(ch - '0' > secondMax && ch - '0' < firstMax){
+                    secondMax = ch - '0';
+                }
             }
-            else if ( d < first && second < d)
-            {
-                second = d;
-            } 
         }
-        return second;
+        return secondMax == -(int)1e5 ? -1 : secondMax;
     }
 }
