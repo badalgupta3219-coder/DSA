@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0018-4sum](https://github.com/badalgupta3219-coder/DSA/tree/master/0018-4sum) |
 | [0039-combination-sum](https://github.com/badalgupta3219-coder/DSA/tree/master/0039-combination-sum) |
 | [0053-maximum-subarray](https://github.com/badalgupta3219-coder/DSA/tree/master/0053-maximum-subarray) |
 | [0134-gas-station](https://github.com/badalgupta3219-coder/DSA/tree/master/0134-gas-station) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0018-4sum](https://github.com/badalgupta3219-coder/DSA/tree/master/0018-4sum) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/badalgupta3219-coder/DSA/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0881-boats-to-save-people](https://github.com/badalgupta3219-coder/DSA/tree/master/0881-boats-to-save-people) |
 | [0969-pancake-sorting](https://github.com/badalgupta3219-coder/DSA/tree/master/0969-pancake-sorting) |
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/badalgupta3219-coder/DSA/tree/master/0018-4sum) |
 | [0881-boats-to-save-people](https://github.com/badalgupta3219-coder/DSA/tree/master/0881-boats-to-save-people) |
 | [0969-pancake-sorting](https://github.com/badalgupta3219-coder/DSA/tree/master/0969-pancake-sorting) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/badalgupta3219-coder/DSA/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
